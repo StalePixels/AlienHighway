@@ -1,0 +1,5 @@
+state.c
+move.c
+game.c
+take.c
+far.c
