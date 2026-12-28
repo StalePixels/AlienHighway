@@ -4,9 +4,19 @@ The second Highway Encounter, from Vortex Software in 1986, for the ZX Spectrum 
 
 Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+You need the original game as `Alien Highway.tap`. The program reads its zones, texts and pictures from that file, and has none of them itself. You must own the original or be allowed to use it.
+
 <img src="docs/screenshots/complex.png" width="256" height="192" alt="The Terratron fires at the towers of the industrial complex"> <img src="docs/screenshots/shots.png" width="256" height="192" alt="The Vorton pushes the Terratron, and an alien burns"> <img src="docs/screenshots/risers.png" width="256" height="192" alt="Boxes that rise and fall, between discs, arrows and springs">
 
-You need the original game as `Alien Highway.tap`. The program reads its zones, texts and pictures from that file, and has none of them itself. You must own the original or be allowed to use it.
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Alien Highway Enhancer](https://spun.nextbestnetwork.com/catalogue/c3zeok). On a Next with SPUN:
+
+```
+.spun get c3zeok
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/c3zeok/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/alien_highway](https://www.stalepixels.com/dev/spooge/alien_highway/).
 
 ## Play
 
